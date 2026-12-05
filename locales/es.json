@@ -1,0 +1,602 @@
+{
+  "general": {
+    "skip_to_content": "Saltar al contenido",
+    "menu": "Menú",
+    "main_menu": "Menú principal",
+    "close": "Cerrar",
+    "theme_toggle": "Tema claro/oscuro",
+    "view_all": "Ver todo",
+    "read_more": "Leer más",
+    "back_home": "Volver al inicio",
+    "website": "Sitio web",
+    "video": "Vídeo",
+    "social": {
+      "discord": "Discord",
+      "youtube": "YouTube"
+    },
+    "copy": "Copiar",
+    "copied": "Copiado"
+  },
+  "product": {
+    "add_to_cart": "Añadir al carrito",
+    "added": "Añadido al carrito",
+    "sold_out": "Agotado",
+    "in_stock": "En stock",
+    "stock_left": "Quedan",
+    "sale": "Oferta",
+    "regular_price": "Precio habitual",
+    "description": "Descripción",
+    "empty": "Todavía no hay productos aquí.",
+    "not_found": "Producto no encontrado",
+    "delivery_servers": "Se entrega en",
+    "purchase_limit": {
+      "lifetime": "Límite: {{ max }} por cliente",
+      "day": "Límite: {{ max }} por cliente al día",
+      "week": "Límite: {{ max }} por cliente a la semana",
+      "month": "Límite: {{ max }} por cliente al mes"
+    },
+    "limit_reached": "Has alcanzado el límite de compra de este producto.",
+    "requires_products": "Requiere: {{ products }}",
+    "requires_any_product": "Requiere uno de: {{ products }}",
+    "add_error": "No se pudo añadir este producto al carrito.",
+    "variables": {
+      "heading": "Opciones del producto",
+      "required": "obligatorio",
+      "choose": "Elige una opción",
+      "choose_options": "Elegir opciones",
+      "price_up": "+{{ amount }}",
+      "price_down": "−{{ amount }}",
+      "price_options": "{{ amount }} por las opciones elegidas",
+      "price_now": "Precio con las opciones elegidas: {{ amount }}",
+      "yes": "Sí",
+      "invalid": "Revisa los campos marcados.",
+      "errors": {
+        "required": "Este campo es obligatorio.",
+        "unknown": "Esta opción no está disponible para el producto.",
+        "type": "El valor tiene un formato incorrecto.",
+        "pattern": "El valor no coincide con el formato requerido.",
+        "unsafe": "Usa una sola palabra: solo letras, números, _ . - y sin espacios.",
+        "too_short": "El valor es demasiado corto.",
+        "too_long": "El valor es demasiado largo.",
+        "too_small": "El valor es demasiado pequeño.",
+        "too_large": "El valor es demasiado grande.",
+        "option": "Elige una de las opciones de la lista."
+      }
+    },
+    "tier": {
+      "upgrade_for": "Mejora por",
+      "upgrade": "Mejorar",
+      "higher_owned": "Nivel superior adquirido",
+      "higher_owned_note": "Ya tienes un nivel superior de este grupo.",
+      "owned": "adquirido",
+      "ladder_label": "Niveles de {{ group }}",
+      "credit_note": "Tu {{ tier }} se descuenta: {{ amount }} menos."
+    },
+    "gallery_show": "Mostrar imagen {{ number }}",
+    "facts": {
+      "billing": "Facturación",
+      "billed_month": "Cada mes",
+      "billed_year": "Cada año",
+      "billed_months": "Cada {{ count }} meses",
+      "billed_years": "Cada {{ count }} años",
+      "short_month": "/ mes",
+      "short_year": "/ año",
+      "short_months": "cada {{ count }} meses",
+      "short_years": "cada {{ count }} años",
+      "duration": "Duración (días)",
+      "gift_card": "Tarjeta regalo",
+      "gift_card_custom": "Elige el importe que quieras entre {{ min }} y {{ max }} al pagar",
+      "gift_card_fixed": "Aplica el código al pagar",
+      "gift": "Regalo",
+      "giftable": "Puedes enviarlo a otro jugador al pagar",
+      "requirement": "Requisito",
+      "verified_minecraft": "Se necesita una cuenta de Minecraft verificada",
+      "download": "Descarga",
+      "license": "Licencia",
+      "license_key": "Clave entregada tras la compra",
+      "activations": "{{ count }} activaciones",
+      "downloads": "Descargas",
+      "download_limit": "Hasta {{ count }} descargas"
+    }
+  },
+  "cart": {
+    "title": "Carrito",
+    "empty": "Tu carrito está vacío.",
+    "continue": "Seguir comprando",
+    "summary": "Resumen del pedido",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "checkout": "Finalizar compra",
+    "remove": "Eliminar",
+    "increase": "Aumentar cantidad",
+    "decrease": "Reducir cantidad",
+    "estimated": "Importe estimado; el importe final se calcula al pagar.",
+    "coupon": {
+      "label": "Código de cupón",
+      "apply": "Aplicar",
+      "applied": "Cupón aplicado",
+      "remove": "Quitar el cupón {{ code }}",
+      "discount": "Descuento ({{ code }})",
+      "free_product": "Se añade un producto de regalo a tu pedido.",
+      "removed": "El cupón {{ code }} ya no es válido y se ha quitado.",
+      "error": "No se pudo aplicar el cupón. Inténtalo de nuevo.",
+      "remove_error": "No se pudo quitar el cupón. Inténtalo de nuevo.",
+      "errors": {
+        "not_found": "Este código de cupón no existe.",
+        "inactive": "Este cupón no está activo en este momento.",
+        "usage_limit_reached": "Este cupón ha alcanzado su límite de uso.",
+        "already_used_by_user": "Ya has usado este cupón.",
+        "not_assigned_to_user": "Este cupón no está disponible para tu cuenta.",
+        "cart_total_below_minimum": "Este cupón requiere un carrito de al menos {{ amount }}.",
+        "invalid_for_product": "Este cupón no se aplica a los productos de tu carrito.",
+        "invalid_type": "Este cupón no se puede usar en este pedido."
+      }
+    },
+    "variable_issue_hint": "Quita este artículo y vuelve a añadirlo con opciones válidas.",
+    "upgrade": {
+      "from": "Mejora desde {{ tier }}",
+      "generic": "Precio de mejora",
+      "credit": "Crédito de nivel: −{{ amount }}"
+    }
+  },
+  "store": {
+    "title": "Tienda",
+    "no_servers": "Todavía no se han añadido servidores.",
+    "no_categories": "Este servidor aún no tiene categorías.",
+    "players_online": "En línea",
+    "filter": "Filtrar productos",
+    "sort": "Ordenar",
+    "sort_default": "Recomendados",
+    "sort_price_asc": "Precio: de menor a mayor",
+    "sort_price_desc": "Precio: de mayor a menor",
+    "sort_name": "Nombre",
+    "price_min": "Precio mín.",
+    "price_max": "Precio máx.",
+    "apply": "Aplicar",
+    "reset": "Borrar",
+    "product_count": "Productos",
+    "servers": "Servidores",
+    "categories": "Categorías",
+    "all_products": "Todos los productos",
+    "sort_newest": "Más recientes",
+    "pagination": "Páginas",
+    "previous_page": "Anterior",
+    "next_page": "Siguiente"
+  },
+  "auth": {
+    "login_title": "Iniciar sesión",
+    "register_title": "Registrarse",
+    "username": "Nombre de usuario",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "confirm_password": "Confirmar contraseña",
+    "new_password": "Nueva contraseña",
+    "submit_login": "Iniciar sesión",
+    "submit_register": "Crear cuenta",
+    "no_account": "¿Aún no tienes cuenta?",
+    "have_account": "¿Ya tienes una cuenta?",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "forgot_title": "Restablece tu contraseña",
+    "forgot_text": "Introduce el correo electrónico de tu cuenta y te enviaremos un enlace para restablecerla.",
+    "send_link": "Enviar enlace",
+    "reset_title": "Crea una nueva contraseña",
+    "reset_submit": "Guardar contraseña",
+    "back_to_login": "Volver a iniciar sesión",
+    "or": "o",
+    "continue_with": "Continuar con",
+    "success_forgot": "Si el correo está registrado, te hemos enviado un enlace para restablecer la contraseña.",
+    "success_reset": "Tu contraseña se ha actualizado. Te llevamos al inicio de sesión.",
+    "error_generic": "Algo salió mal. Revisa tus datos e inténtalo de nuevo.",
+    "logout": "Cerrar sesión",
+    "microsoft": "Iniciar sesión con Microsoft",
+    "microsoft_hint": "Usa tu cuenta de Minecraft: Java Edition. Las compras se entregan en tu cuenta verificada.",
+    "microsoft_bedrock_hint": "Los jugadores de Bedrock pueden iniciar sesión con su cuenta de Xbox.",
+    "connected": "Conectado: {{ username }}"
+  },
+  "account": {
+    "title": "Mi cuenta",
+    "guest": "Inicia sesión para ver el perfil",
+    "member_since": "Miembro desde",
+    "balance": "Saldo",
+    "top_up": "Recargar saldo",
+    "wall": "Muro del perfil",
+    "no_wall": "Aún no hay mensajes.",
+    "data_export": "Descargar tus datos",
+    "orders": "Pedidos",
+    "orders_lead": "Tus compras en esta tienda.",
+    "orders_empty": "Aún no has realizado ningún pedido.",
+    "orders_load_failed": "No se pudieron cargar tus pedidos. Actualiza la página.",
+    "order_not_found": "No encontramos este pedido.",
+    "order_number": "Pedido {{ number }}",
+    "older_orders": "Ver pedidos anteriores",
+    "back_to_account": "Volver a mi cuenta",
+    "back_to_orders": "Todos los pedidos",
+    "order_items": "Artículos",
+    "order_subtotal": "Subtotal",
+    "order_discount": "Descuento",
+    "order_tax": "Impuesto",
+    "order_total": "Total",
+    "order_refunded": "Reembolsado",
+    "order_receipt": "Recibo",
+    "order_invoice": "Factura",
+    "community_privacy": "Privacidad en la comunidad",
+    "subscriptions": "Suscripciones",
+    "redeem": {
+      "title": "Canjear un código",
+      "help": "¿Tienes un código? Introdúcelo para recibir tu recompensa.",
+      "label": "Código",
+      "submit": "Canjear",
+      "success": "Código canjeado. Tu cuenta se ha actualizado."
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "empty": "Aún no hay publicaciones.",
+    "not_found": "Publicación no encontrada.",
+    "by": "Por",
+    "back": "Todas las publicaciones"
+  },
+  "forum": {
+    "title": "Foro",
+    "topics": "Temas",
+    "replies": "Respuestas",
+    "views": "Visitas",
+    "empty": "Aún no hay categorías en el foro.",
+    "no_topics": "Aún no hay temas en esta categoría.",
+    "not_found": "Tema no encontrado.",
+    "pinned": "Fijado",
+    "locked": "Cerrado",
+    "login_to_reply": "Inicia sesión para responder",
+    "new_topic": "Nuevo tema",
+    "new_title": "Crear un tema",
+    "category": "Categoría",
+    "topic_title": "Título",
+    "message": "Mensaje",
+    "post_topic": "Publicar tema",
+    "reply": "Responder",
+    "send_reply": "Enviar respuesta",
+    "pending_notice": "Tu tema se envió y está pendiente de aprobación.",
+    "locked_notice": "Este tema está bloqueado.",
+    "login_to_post": "Inicia sesión para crear un tema"
+  },
+  "help": {
+    "title": "Ayuda",
+    "empty": "El centro de ayuda está vacío.",
+    "faq": "Preguntas frecuentes",
+    "no_articles": "Aún no hay artículos en esta categoría."
+  },
+  "search": {
+    "title": "Buscar",
+    "placeholder": "Buscar productos",
+    "submit": "Buscar",
+    "hint": "Escribe el nombre del producto que buscas.",
+    "empty": "Ningún producto coincide con tu búsqueda."
+  },
+  "stats": {
+    "online": "Jugadores en línea",
+    "members": "Miembros",
+    "sales": "Ventas",
+    "servers": "Servidores"
+  },
+  "page": {
+    "empty": "No se encontró el contenido de la página."
+  },
+  "legal": {
+    "rules": "Normas",
+    "privacy_policy": "Política de privacidad",
+    "terms_of_service": "Términos del servicio",
+    "empty": "Esta página aún no se ha creado.",
+    "index_title": "Políticas",
+    "platform_heading": "Documentos de Crafter",
+    "version": "Versión {{ version }}",
+    "back_to_index": "Todas las políticas"
+  },
+  "errors": {
+    "not_found_title": "Página no encontrada",
+    "not_found_text": "Es posible que la página que buscas se haya movido o eliminado.",
+    "server_title": "Algo salió mal",
+    "server_text": "No podemos mostrar esta página ahora mismo. Inténtalo de nuevo en un momento.",
+    "maintenance_title": "En mantenimiento",
+    "maintenance_text": "La tienda está en mantenimiento por un breve tiempo. Vuelve a intentarlo pronto."
+  },
+  "cookie": {
+    "label": "Aviso de cookies",
+    "text": "Usamos cookies necesarias para que el sitio funcione.",
+    "policy": "Detalles",
+    "accept": "Aceptar"
+  },
+  "localization": {
+    "language": "Idioma",
+    "currency": "Moneda",
+    "search_currency": "Buscar moneda",
+    "no_results": "No se encontraron monedas"
+  },
+  "content": {
+    "announcement": "20 % de descuento en todos los rangos este fin de semana",
+    "custom_html": "<p>Contenido personalizado</p>",
+    "faq": {
+      "heading": "Preguntas frecuentes",
+      "delivery_question": "¿Cuánto tarda la entrega?",
+      "delivery_answer": "<p>Los artículos se entregan en el juego en cuanto se confirma tu pago.</p>",
+      "refund_question": "¿Puedo obtener un reembolso?",
+      "refund_answer": "<p>Los artículos sin usar pueden reembolsarse en un plazo de 14 días.</p>",
+      "payment_question": "¿Qué métodos de pago hay disponibles?",
+      "payment_answer": "<p>Puedes pagar con tarjeta o con tu saldo.</p>",
+      "when_delivered_question": "¿Cuándo se entrega el artículo?"
+    },
+    "featured_products": "Productos destacados",
+    "common": {
+      "store": "Tienda",
+      "all_products": "Todos los productos",
+      "cart": "Carrito",
+      "search": "Buscar",
+      "blog": "Blog",
+      "forum": "Foro",
+      "help": "Ayuda",
+      "contact": "Contacto",
+      "applications": "Solicitudes"
+    },
+    "footer": {
+      "text": "<p>Una tienda rápida y segura para jugadores.</p>",
+      "community": "Comunidad",
+      "follow_us": "Síguenos"
+    },
+    "about": {
+      "heading": "Sobre nosotros",
+      "text": "<p>Ofrecemos a nuestra comunidad una experiencia de juego justa, rápida y segura.</p>"
+    },
+    "hero": {
+      "heading": "Bienvenido a nuestro servidor",
+      "subheading": "Rangos, cofres y más, entregados <strong>al instante</strong>.",
+      "shop_button": "Ir a la tienda",
+      "join_server": "Unirse al servidor",
+      "how_to_join": "¿Cómo me uno?"
+    },
+    "events": {
+      "heading": "Nuevos eventos cada día",
+      "text": "<p>Torneos, recompensas de temporada y eventos de la comunidad mantienen vivo el servidor.</p>",
+      "button": "Eventos"
+    },
+    "announcements": "Anuncios",
+    "cart_note": "<p>Los pagos se procesan de forma segura con CrafterPayments.</p>",
+    "product": {
+      "delivery_text": "<p>Tras el pago, el artículo se entrega automáticamente en el juego.</p>",
+      "before_you_buy": "Antes de comprar"
+    },
+    "features": {
+      "heading": "¿Por qué nosotros?",
+      "instant_delivery": "Entrega instantánea",
+      "instant_delivery_text": "Los artículos se entregan automáticamente en el juego tras el pago.",
+      "secure_payments": "Pagos seguros",
+      "secure_payments_text": "Los pagos están protegidos por CrafterPayments.",
+      "live_support": "Soporte en vivo",
+      "live_support_text": "Nuestro equipo responde a los tickets de soporte todos los días.",
+      "always_open": "Acceso 24/7",
+      "always_open_text": "La tienda siempre está abierta."
+    },
+    "video": {
+      "heading": "Tráiler del servidor"
+    },
+    "help": {
+      "heading": "¿No encuentras una respuesta?",
+      "text": "<p>Puedes abrir un ticket con nuestro equipo de soporte.</p>",
+      "button": "Abrir un ticket de soporte"
+    },
+    "contact": {
+      "heading": "Contáctanos",
+      "support_title": "Ticket de soporte",
+      "support_text": "Abre un ticket de soporte para preguntas sobre tu pedido.",
+      "help_title": "Centro de ayuda",
+      "help_text": "Respuestas a las preguntas frecuentes."
+    },
+    "blog": {
+      "more_posts": "Más publicaciones"
+    },
+    "order": {
+      "account_label": "Ir a mi cuenta"
+    },
+    "community": {
+      "goals_heading": "Objetivos de la comunidad",
+      "donators_heading": "Mejores donadores",
+      "payments_heading": "Pagos recientes"
+    },
+    "games": {
+      "hero_heading": "Tu servidor, tu comunidad",
+      "hero_subheading": "Rangos, cosméticos y cajas entregados en el juego en cuanto pagas.",
+      "vote_button": "Vota por nosotros",
+      "servers_heading": "Nuestros servidores",
+      "ranks_heading": "Rangos",
+      "ranks_text": "Apoya al servidor y desbloquea ventajas extra.",
+      "cosmetics_heading": "Cosméticos",
+      "cosmetics_text": "Destaca con mascotas, estelas y sombreros.",
+      "discord_heading": "Únete a la comunidad",
+      "discord_text": "<p>Eventos, sorteos y soporte en nuestro Discord.</p>",
+      "discord_button": "Unirse a Discord",
+      "faq_join_question": "¿Cómo entro al servidor?",
+      "faq_join_answer": "<p>Copia la dirección del servidor de arriba y añádela a la lista de servidores de tu juego.</p>",
+      "faq_chest_question": "¿Qué es el cofre?",
+      "faq_chest_answer": "<p>Lo que compras espera en tu cofre hasta que lo reclames en el juego, así no pierdes nada si estás desconectado.</p>",
+      "chest_text": "Lo que compraste o recibiste espera aquí hasta que lo uses en el juego.",
+      "vote_text": "Vota por nosotros cada día en estos sitios y reclama tu recompensa.",
+      "punishments_text": "Baneos, silencios y advertencias aplicados en nuestros servidores.",
+      "auth_intro": "Inicia sesión con tu cuenta de juego para recibir tus compras.",
+      "open_chest": "Abrir mi cofre",
+      "vote": "Votar",
+      "punishments": "Sanciones",
+      "chest": "Cofre",
+      "server_status_heading": "Estado del servidor"
+    }
+  },
+  "formats": {
+    "date": "%d/%m/%Y"
+  },
+  "order": {
+    "complete_title": "Gracias por tu pedido",
+    "complete_text": "Hemos recibido tu pago.",
+    "processing_title": "Tu pago se está procesando",
+    "processing_text": "Esta página se actualiza sola cuando se confirma el pago.",
+    "not_completed_title": "Tu pedido no se completó",
+    "not_completed_text": "No se ha cobrado nada. Puedes volver a tu carrito e intentarlo de nuevo.",
+    "invalid_title": "Pedido no encontrado",
+    "invalid_text": "Este enlace de pedido no es válido o ha caducado.",
+    "test_mode": "Modo de prueba",
+    "test_mode_text": "Era un pedido de prueba; no se ha cobrado dinero real.",
+    "number": "Número de pedido",
+    "date": "Fecha",
+    "items": "Artículos",
+    "total": "Total",
+    "back_to_cart": "Volver al carrito",
+    "delivery": {
+      "pending": "Entrega en curso",
+      "delivered": "Entregado",
+      "needs_review": "La entrega está en revisión",
+      "failed": "La entrega ha fallado. Nuestro equipo ya ha sido avisado.",
+      "refunded": "Reembolsado"
+    }
+  },
+  "sale": {
+    "ends_in": "Termina en {{ time }}",
+    "ends_in_days": "Termina en {{ days }} d {{ hours }} h",
+    "ended": "Oferta finalizada",
+    "off": "{{ amount }} de descuento",
+    "shop_now": "Ver la oferta"
+  },
+  "community": {
+    "anonymous": "Anónimo",
+    "goal_reached": "¡Objetivo alcanzado!",
+    "goal_monthly": "Objetivo mensual",
+    "goal_progress": "{{ progress }} de {{ target }}",
+    "goal_percent": "{{ percent }} % completado",
+    "goal_ends": "Termina el",
+    "goals_empty": "No hay objetivos activos en este momento.",
+    "donators_empty": "Aún no hay donadores destacados.",
+    "payments_empty": "Aún no hay pagos recientes.",
+    "just_now": "ahora mismo",
+    "minutes_ago": "hace {{ count }} min",
+    "hours_ago": "hace {{ count }} h",
+    "days_ago": "hace {{ count }} d"
+  },
+  "support": {
+    "title": "Soporte",
+    "lead": "Tus tickets de soporte en esta tienda.",
+    "new": "Nuevo ticket",
+    "login": "Inicia sesión para ver tus tickets de soporte.",
+    "empty": "Aún no has abierto ningún ticket de soporte.",
+    "new_title": "Abrir un ticket de soporte",
+    "no_categories": "Los tickets de soporte aún no están disponibles en esta tienda.",
+    "subject": "Asunto",
+    "category": "Categoría",
+    "message": "Mensaje",
+    "attachments": "Adjuntos",
+    "attachments_hint": "PNG, JPG, WEBP o PDF, hasta 10 MB cada uno, máximo 5 archivos.",
+    "create_submit": "Enviar ticket",
+    "reply_title": "Responder",
+    "reply_submit": "Enviar respuesta",
+    "close": "Cerrar ticket",
+    "reopen": "Reabrir ticket",
+    "closed_note": "Este ticket está cerrado. Reábrelo si aún necesitas ayuda.",
+    "system": "Respuesta automática",
+    "you": "Tú",
+    "not_found": "No se encontró este ticket.",
+    "status": {
+      "open": "Abierto",
+      "replied": "Respondido",
+      "in_progress": "En curso",
+      "closed": "Cerrado"
+    },
+    "errors": {
+      "file_type": "Solo se pueden adjuntar archivos PNG, JPG, WEBP y PDF.",
+      "file_size": "Cada archivo puede tener como máximo 10 MB.",
+      "too_many": "Puedes adjuntar como máximo 5 archivos.",
+      "upload_failed": "No se pudo subir un archivo. Inténtalo de nuevo."
+    }
+  },
+  "applications": {
+    "title": "Solicitudes",
+    "lead": "Solicita unirte al equipo. Elige un formulario para empezar.",
+    "apply": "Solicitar",
+    "empty": "No hay solicitudes abiertas por ahora.",
+    "mine": "Tus solicitudes",
+    "team_note": "Nota del equipo",
+    "status": {
+      "pending": "Pendiente",
+      "approved": "Aprobada",
+      "rejected": "Rechazada"
+    },
+    "login": "Inicia sesión para solicitar",
+    "submit": "Enviar solicitud",
+    "sent": "Tu solicitud se envió.",
+    "not_found": "No se encontró este formulario de solicitud."
+  },
+  "games": {
+    "servers": {
+      "address": "Dirección del servidor",
+      "open_store": "Abrir la tienda",
+      "players_online": "Jugadores en línea: {{ online }}",
+      "servers_online": "Servidores en línea: {{ online }}"
+    },
+    "ranks": {
+      "most_popular": "El más popular"
+    },
+    "chest": {
+      "title": "Cofre",
+      "use": "Usar",
+      "used": "Usado",
+      "received": "Recibido el",
+      "empty": "Tu cofre está vacío.",
+      "login": "Inicia sesión para ver tu cofre.",
+      "use_success": "Enviado al servidor. Entra al juego para recibirlo."
+    },
+    "vote": {
+      "title": "Votar",
+      "open": "Votar",
+      "claim": "Reclamar recompensa",
+      "cooldown": "Espera: {{ hours }} h",
+      "empty": "Todavía no hay sitios de votación.",
+      "claimed": "Recompensa reclamada."
+    },
+    "punishments": {
+      "title": "Sanciones",
+      "player": "Jugador",
+      "type": "Tipo",
+      "reason": "Motivo",
+      "staff": "Moderador",
+      "date": "Fecha",
+      "expires": "Fin",
+      "permanent": "Permanente",
+      "expired": "Expirada",
+      "empty": "No hay sanciones que mostrar.",
+      "types": {
+        "all": "Todas",
+        "ban": "Baneo",
+        "mute": "Silencio",
+        "kick": "Expulsión",
+        "warn": "Advertencia"
+      }
+    },
+    "discord": {
+      "join": "Únete a nuestro Discord"
+    },
+    "account": {
+      "minecraft_title": "Cuenta de Minecraft",
+      "verified": "Verificado con Microsoft",
+      "edition_java": "Java Edition",
+      "edition_bedrock": "Bedrock Edition",
+      "connect": "Vincular cuenta de Microsoft",
+      "connect_hint": "Tu nombre de usuario en el sitio debe coincidir con tu nombre de Minecraft.",
+      "unlink": "Desvincular"
+    },
+    "server_status": {
+      "online": "En línea",
+      "offline": "Sin conexión",
+      "stale": "Último estado conocido",
+      "checking": "Comprobando estado…",
+      "players": "Jugadores",
+      "map": "Mapa",
+      "version": "Versión",
+      "join": "Unirse",
+      "copy_address": "Copiar dirección",
+      "offline_hint": "Este servidor está fuera de línea ahora mismo."
+    }
+  }
+}

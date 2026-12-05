@@ -1,0 +1,13 @@
+{
+  "name": "Crafter Game Server Starter",
+  "version": "1.2.0",
+  "themeVersion": 2,
+  "author": {
+    "id": "crafter",
+    "name": "Crafter"
+  },
+  "description": "Starter theme for game server stores: player sign-in, server list, ranks, chest, vote, punishments, forum and Discord.",
+  "preview": {
+    "defaultDataset": "minecraft"
+  }
+}

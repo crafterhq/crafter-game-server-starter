@@ -1,0 +1,50 @@
+{%- comment -%}
+  Custom pages (/<slug>): the `page` variable. templates/page.json is the default; templates/page.<suffix>.json is
+  chosen by the page's template suffix (e.g. page.contact.json).
+  page.content is store-owner content: printed with lexical_html if it is Lexical JSON, with | raw if it is HTML.
+  App blocks (#410, #679) added in the theme editor follow the content.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<div class="section">
+  <div class="container{% if s.narrow %} container--narrow{% endif %}">
+    {%- if page -%}
+      {%- if s.show_title -%}<h1>{{ page.title }}</h1>{%- endif -%}
+      <div class="rte">
+        {%- if page.content contains '"root"' -%}
+          {{ page.content | lexical_html }}
+        {%- else -%}
+          {{ page.content | raw }}
+        {%- endif -%}
+      </div>
+      {%- for block in section.blocks -%}
+        {%- if block.type == '@app' -%}
+          <div class="app-block" {{ block.crafter_attributes }}>{{ block.content }}</div>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- else -%}
+      <p class="empty">{{ 'page.empty' | t }}</p>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.main-page.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_title",
+      "label": "t:sections.main-page.settings.show_title.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "narrow",
+      "label": "t:sections.main-page.settings.narrow.label",
+      "default": true
+    }
+  ],
+  "blocks": [{ "type": "@app" }]
+}
+{% endschema %}

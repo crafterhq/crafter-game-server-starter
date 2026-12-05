@@ -1,0 +1,602 @@
+{
+  "general": {
+    "skip_to_content": "Chuyển đến nội dung",
+    "menu": "Menu",
+    "main_menu": "Menu chính",
+    "close": "Đóng",
+    "theme_toggle": "Giao diện sáng/tối",
+    "view_all": "Xem tất cả",
+    "read_more": "Đọc thêm",
+    "back_home": "Về trang chủ",
+    "website": "Trang web",
+    "video": "Video",
+    "social": {
+      "discord": "Discord",
+      "youtube": "YouTube"
+    },
+    "copy": "Sao chép",
+    "copied": "Đã sao chép"
+  },
+  "product": {
+    "add_to_cart": "Thêm vào giỏ hàng",
+    "added": "Đã thêm vào giỏ hàng",
+    "sold_out": "Hết hàng",
+    "in_stock": "Còn hàng",
+    "stock_left": "Còn lại",
+    "sale": "Giảm giá",
+    "regular_price": "Giá gốc",
+    "description": "Mô tả",
+    "empty": "Chưa có sản phẩm nào ở đây.",
+    "not_found": "Không tìm thấy sản phẩm",
+    "delivery_servers": "Giao đến",
+    "purchase_limit": {
+      "lifetime": "Giới hạn: {{ max }} mỗi khách hàng",
+      "day": "Giới hạn: {{ max }} mỗi khách hàng mỗi ngày",
+      "week": "Giới hạn: {{ max }} mỗi khách hàng mỗi tuần",
+      "month": "Giới hạn: {{ max }} mỗi khách hàng mỗi tháng"
+    },
+    "limit_reached": "Bạn đã đạt giới hạn mua sản phẩm này.",
+    "requires_products": "Yêu cầu: {{ products }}",
+    "requires_any_product": "Yêu cầu một trong: {{ products }}",
+    "add_error": "Không thể thêm sản phẩm này vào giỏ hàng.",
+    "variables": {
+      "heading": "Tùy chọn sản phẩm",
+      "required": "bắt buộc",
+      "choose": "Chọn một tùy chọn",
+      "choose_options": "Chọn tùy chọn",
+      "price_up": "+{{ amount }}",
+      "price_down": "−{{ amount }}",
+      "price_options": "{{ amount }} cho các tùy chọn đã chọn",
+      "price_now": "Giá với các tùy chọn đã chọn: {{ amount }}",
+      "yes": "Có",
+      "invalid": "Hãy kiểm tra các trường được đánh dấu.",
+      "errors": {
+        "required": "Trường này là bắt buộc.",
+        "unknown": "Tùy chọn này không có cho sản phẩm.",
+        "type": "Giá trị có định dạng không đúng.",
+        "pattern": "Giá trị không khớp với định dạng yêu cầu.",
+        "unsafe": "Dùng một từ duy nhất: chỉ chữ cái, chữ số, _ . - và không có dấu cách.",
+        "too_short": "Giá trị quá ngắn.",
+        "too_long": "Giá trị quá dài.",
+        "too_small": "Giá trị quá nhỏ.",
+        "too_large": "Giá trị quá lớn.",
+        "option": "Hãy chọn một trong các tùy chọn được liệt kê."
+      }
+    },
+    "tier": {
+      "upgrade_for": "Nâng cấp với giá",
+      "upgrade": "Nâng cấp",
+      "higher_owned": "Đã có cấp cao hơn",
+      "higher_owned_note": "Bạn đã sở hữu cấp cao hơn trong nhóm này.",
+      "owned": "đã sở hữu",
+      "ladder_label": "Các cấp {{ group }}",
+      "credit_note": "{{ tier }} của bạn được khấu trừ: giảm {{ amount }}."
+    },
+    "gallery_show": "Hiển thị ảnh {{ number }}",
+    "facts": {
+      "billing": "Thanh toán định kỳ",
+      "billed_month": "Hằng tháng",
+      "billed_year": "Hằng năm",
+      "billed_months": "Mỗi {{ count }} tháng",
+      "billed_years": "Mỗi {{ count }} năm",
+      "short_month": "/ tháng",
+      "short_year": "/ năm",
+      "short_months": "mỗi {{ count }} tháng",
+      "short_years": "mỗi {{ count }} năm",
+      "duration": "Thời hạn (ngày)",
+      "gift_card": "Thẻ quà tặng",
+      "gift_card_custom": "Chọn số tiền bất kỳ từ {{ min }} đến {{ max }} khi thanh toán",
+      "gift_card_fixed": "Áp dụng mã khi thanh toán",
+      "gift": "Quà tặng",
+      "giftable": "Bạn có thể tặng sản phẩm này cho người chơi khác khi thanh toán",
+      "requirement": "Yêu cầu",
+      "verified_minecraft": "Cần có tài khoản Minecraft đã xác minh",
+      "download": "Tải xuống",
+      "license": "Giấy phép",
+      "license_key": "Khóa được gửi sau khi mua",
+      "activations": "{{ count }} lượt kích hoạt",
+      "downloads": "Lượt tải",
+      "download_limit": "Tối đa {{ count }} lượt tải"
+    }
+  },
+  "cart": {
+    "title": "Giỏ hàng",
+    "empty": "Giỏ hàng của bạn đang trống.",
+    "continue": "Tiếp tục mua sắm",
+    "summary": "Tóm tắt đơn hàng",
+    "subtotal": "Tạm tính",
+    "total": "Tổng cộng",
+    "checkout": "Thanh toán",
+    "remove": "Xóa",
+    "increase": "Tăng số lượng",
+    "decrease": "Giảm số lượng",
+    "estimated": "Số tiền ước tính; số tiền cuối cùng được xác định khi thanh toán.",
+    "coupon": {
+      "label": "Mã giảm giá",
+      "apply": "Áp dụng",
+      "applied": "Mã giảm giá đã áp dụng",
+      "remove": "Gỡ mã giảm giá {{ code }}",
+      "discount": "Giảm giá ({{ code }})",
+      "free_product": "Đơn hàng của bạn được tặng kèm một sản phẩm.",
+      "removed": "Mã giảm giá {{ code }} không còn hiệu lực nên đã bị gỡ.",
+      "error": "Không thể áp dụng mã giảm giá. Hãy thử lại.",
+      "remove_error": "Không thể gỡ mã giảm giá. Hãy thử lại.",
+      "errors": {
+        "not_found": "Mã giảm giá này không tồn tại.",
+        "inactive": "Mã giảm giá này hiện không hoạt động.",
+        "usage_limit_reached": "Mã giảm giá này đã hết lượt sử dụng.",
+        "already_used_by_user": "Bạn đã dùng mã giảm giá này rồi.",
+        "not_assigned_to_user": "Mã giảm giá này không dành cho tài khoản của bạn.",
+        "cart_total_below_minimum": "Mã giảm giá này yêu cầu giỏ hàng tối thiểu {{ amount }}.",
+        "invalid_for_product": "Mã giảm giá này không áp dụng cho sản phẩm trong giỏ hàng của bạn.",
+        "invalid_type": "Không thể dùng mã giảm giá này cho đơn hàng này."
+      }
+    },
+    "variable_issue_hint": "Hãy xóa sản phẩm này và thêm lại với tùy chọn hợp lệ.",
+    "upgrade": {
+      "from": "Nâng cấp từ {{ tier }}",
+      "generic": "Giá nâng cấp",
+      "credit": "Khấu trừ cấp: −{{ amount }}"
+    }
+  },
+  "store": {
+    "title": "Cửa hàng",
+    "no_servers": "Chưa có máy chủ nào được thêm.",
+    "no_categories": "Máy chủ này chưa có danh mục nào.",
+    "players_online": "Trực tuyến",
+    "filter": "Lọc sản phẩm",
+    "sort": "Sắp xếp",
+    "sort_default": "Đề xuất",
+    "sort_price_asc": "Giá: thấp đến cao",
+    "sort_price_desc": "Giá: cao đến thấp",
+    "sort_name": "Tên",
+    "price_min": "Giá thấp nhất",
+    "price_max": "Giá cao nhất",
+    "apply": "Áp dụng",
+    "reset": "Xóa bộ lọc",
+    "product_count": "Sản phẩm",
+    "servers": "Máy chủ",
+    "categories": "Danh mục",
+    "all_products": "Tất cả sản phẩm",
+    "sort_newest": "Mới nhất",
+    "pagination": "Trang",
+    "previous_page": "Trước",
+    "next_page": "Tiếp"
+  },
+  "auth": {
+    "login_title": "Đăng nhập",
+    "register_title": "Đăng ký",
+    "username": "Tên người dùng",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "confirm_password": "Xác nhận mật khẩu",
+    "new_password": "Mật khẩu mới",
+    "submit_login": "Đăng nhập",
+    "submit_register": "Tạo tài khoản",
+    "no_account": "Chưa có tài khoản?",
+    "have_account": "Đã có tài khoản?",
+    "forgot": "Quên mật khẩu",
+    "forgot_title": "Đặt lại mật khẩu",
+    "forgot_text": "Nhập email tài khoản của bạn, chúng tôi sẽ gửi liên kết đặt lại mật khẩu.",
+    "send_link": "Gửi liên kết",
+    "reset_title": "Đặt mật khẩu mới",
+    "reset_submit": "Lưu mật khẩu",
+    "back_to_login": "Quay lại đăng nhập",
+    "or": "hoặc",
+    "continue_with": "Tiếp tục với",
+    "success_forgot": "Nếu email đã được đăng ký, liên kết đặt lại mật khẩu đã được gửi.",
+    "success_reset": "Mật khẩu của bạn đã được cập nhật. Đang chuyển đến trang đăng nhập.",
+    "error_generic": "Đã xảy ra lỗi. Hãy kiểm tra thông tin và thử lại.",
+    "logout": "Đăng xuất",
+    "microsoft": "Đăng nhập bằng Microsoft",
+    "microsoft_hint": "Dùng tài khoản Minecraft: Java Edition. Vật phẩm đã mua được giao vào tài khoản đã xác minh của bạn.",
+    "microsoft_bedrock_hint": "Người chơi Bedrock có thể đăng nhập bằng tài khoản Xbox.",
+    "connected": "Đã liên kết: {{ username }}"
+  },
+  "account": {
+    "title": "Tài khoản của tôi",
+    "guest": "Đăng nhập để xem hồ sơ",
+    "member_since": "Thành viên từ",
+    "balance": "Số dư",
+    "top_up": "Nạp số dư",
+    "wall": "Tường hồ sơ",
+    "no_wall": "Chưa có tin nhắn nào.",
+    "data_export": "Tải xuống dữ liệu của bạn",
+    "orders": "Đơn hàng",
+    "orders_lead": "Các giao dịch mua của bạn tại cửa hàng này.",
+    "orders_empty": "Bạn chưa có đơn hàng nào.",
+    "orders_load_failed": "Không thể tải đơn hàng. Vui lòng làm mới trang.",
+    "order_not_found": "Không tìm thấy đơn hàng này.",
+    "order_number": "Đơn hàng {{ number }}",
+    "older_orders": "Hiển thị đơn hàng cũ hơn",
+    "back_to_account": "Quay lại tài khoản của tôi",
+    "back_to_orders": "Tất cả đơn hàng",
+    "order_items": "Sản phẩm",
+    "order_subtotal": "Tạm tính",
+    "order_discount": "Giảm giá",
+    "order_tax": "Thuế",
+    "order_total": "Tổng cộng",
+    "order_refunded": "Đã hoàn tiền",
+    "order_receipt": "Biên lai",
+    "order_invoice": "Hóa đơn",
+    "community_privacy": "Quyền riêng tư cộng đồng",
+    "subscriptions": "Gói đăng ký",
+    "redeem": {
+      "title": "Đổi mã",
+      "help": "Bạn có mã? Nhập mã để nhận phần thưởng.",
+      "label": "Mã",
+      "submit": "Đổi",
+      "success": "Đã đổi mã. Tài khoản của bạn đã được cập nhật."
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "empty": "Chưa có bài viết nào.",
+    "not_found": "Không tìm thấy bài viết.",
+    "by": "Bởi",
+    "back": "Tất cả bài viết"
+  },
+  "forum": {
+    "title": "Diễn đàn",
+    "topics": "Chủ đề",
+    "replies": "Trả lời",
+    "views": "Lượt xem",
+    "empty": "Chưa có danh mục diễn đàn nào.",
+    "no_topics": "Danh mục này chưa có chủ đề nào.",
+    "not_found": "Không tìm thấy chủ đề.",
+    "pinned": "Đã ghim",
+    "locked": "Đã khóa",
+    "login_to_reply": "Đăng nhập để trả lời",
+    "new_topic": "Chủ đề mới",
+    "new_title": "Tạo chủ đề",
+    "category": "Danh mục",
+    "topic_title": "Tiêu đề",
+    "message": "Nội dung",
+    "post_topic": "Đăng chủ đề",
+    "reply": "Trả lời",
+    "send_reply": "Gửi trả lời",
+    "pending_notice": "Chủ đề của bạn đã được gửi và đang chờ duyệt.",
+    "locked_notice": "Chủ đề này đã bị khóa.",
+    "login_to_post": "Đăng nhập để tạo chủ đề"
+  },
+  "help": {
+    "title": "Trợ giúp",
+    "empty": "Trung tâm trợ giúp đang trống.",
+    "faq": "Câu hỏi thường gặp",
+    "no_articles": "Danh mục này chưa có bài viết nào."
+  },
+  "search": {
+    "title": "Tìm kiếm",
+    "placeholder": "Tìm sản phẩm",
+    "submit": "Tìm kiếm",
+    "hint": "Nhập tên sản phẩm bạn đang tìm.",
+    "empty": "Không có sản phẩm nào phù hợp với tìm kiếm của bạn."
+  },
+  "stats": {
+    "online": "Người chơi trực tuyến",
+    "members": "Thành viên",
+    "sales": "Lượt bán",
+    "servers": "Máy chủ"
+  },
+  "page": {
+    "empty": "Không tìm thấy nội dung trang."
+  },
+  "legal": {
+    "rules": "Quy tắc",
+    "privacy_policy": "Chính sách quyền riêng tư",
+    "terms_of_service": "Điều khoản dịch vụ",
+    "empty": "Trang này chưa được viết.",
+    "index_title": "Chính sách",
+    "platform_heading": "Tài liệu của Crafter",
+    "version": "Phiên bản {{ version }}",
+    "back_to_index": "Tất cả chính sách"
+  },
+  "errors": {
+    "not_found_title": "Không tìm thấy trang",
+    "not_found_text": "Trang bạn đang tìm có thể đã được di chuyển hoặc bị xóa.",
+    "server_title": "Đã xảy ra lỗi",
+    "server_text": "Hiện không thể hiển thị trang này. Vui lòng thử lại sau giây lát.",
+    "maintenance_title": "Đang bảo trì",
+    "maintenance_text": "Cửa hàng đang bảo trì trong thời gian ngắn. Vui lòng quay lại sau."
+  },
+  "cookie": {
+    "label": "Thông báo cookie",
+    "text": "Chúng tôi sử dụng các cookie cần thiết để trang web hoạt động.",
+    "policy": "Chi tiết",
+    "accept": "OK"
+  },
+  "localization": {
+    "language": "Ngôn ngữ",
+    "currency": "Tiền tệ",
+    "search_currency": "Tìm tiền tệ",
+    "no_results": "Không tìm thấy tiền tệ"
+  },
+  "content": {
+    "announcement": "Giảm 20% tất cả các rank cuối tuần này",
+    "custom_html": "<p>Nội dung tùy chỉnh</p>",
+    "faq": {
+      "heading": "Câu hỏi thường gặp",
+      "delivery_question": "Giao hàng mất bao lâu?",
+      "delivery_answer": "<p>Vật phẩm được giao vào game ngay khi thanh toán của bạn được xác nhận.</p>",
+      "refund_question": "Tôi có được hoàn tiền không?",
+      "refund_answer": "<p>Vật phẩm chưa sử dụng có thể được hoàn tiền trong vòng 14 ngày.</p>",
+      "payment_question": "Có những phương thức thanh toán nào?",
+      "payment_answer": "<p>Bạn có thể thanh toán bằng thẻ hoặc bằng số dư.</p>",
+      "when_delivered_question": "Khi nào vật phẩm được giao?"
+    },
+    "featured_products": "Sản phẩm nổi bật",
+    "common": {
+      "store": "Cửa hàng",
+      "all_products": "Tất cả sản phẩm",
+      "cart": "Giỏ hàng",
+      "search": "Tìm kiếm",
+      "blog": "Blog",
+      "forum": "Diễn đàn",
+      "help": "Trợ giúp",
+      "contact": "Liên hệ",
+      "applications": "Đơn ứng tuyển"
+    },
+    "footer": {
+      "text": "<p>Cửa hàng nhanh chóng và an toàn dành cho người chơi.</p>",
+      "community": "Cộng đồng",
+      "follow_us": "Theo dõi chúng tôi"
+    },
+    "about": {
+      "heading": "Về chúng tôi",
+      "text": "<p>Chúng tôi mang đến cho cộng đồng trải nghiệm chơi game công bằng, nhanh chóng và an toàn.</p>"
+    },
+    "hero": {
+      "heading": "Chào mừng đến với máy chủ của chúng tôi",
+      "subheading": "Rank, rương và nhiều hơn nữa, giao <strong>ngay lập tức</strong>.",
+      "shop_button": "Đến cửa hàng",
+      "join_server": "Tham gia máy chủ",
+      "how_to_join": "Làm sao để tham gia?"
+    },
+    "events": {
+      "heading": "Sự kiện mới mỗi ngày",
+      "text": "<p>Giải đấu, phần thưởng mùa và sự kiện cộng đồng giúp máy chủ luôn sôi động.</p>",
+      "button": "Sự kiện"
+    },
+    "announcements": "Thông báo",
+    "cart_note": "<p>Thanh toán được CrafterPayments xử lý an toàn.</p>",
+    "product": {
+      "delivery_text": "<p>Sau khi thanh toán, vật phẩm được giao tự động vào game.</p>",
+      "before_you_buy": "Trước khi mua"
+    },
+    "features": {
+      "heading": "Vì sao chọn chúng tôi?",
+      "instant_delivery": "Giao ngay lập tức",
+      "instant_delivery_text": "Vật phẩm được giao tự động vào game sau khi thanh toán.",
+      "secure_payments": "Thanh toán an toàn",
+      "secure_payments_text": "Thanh toán được bảo vệ bởi CrafterPayments.",
+      "live_support": "Hỗ trợ trực tiếp",
+      "live_support_text": "Đội ngũ của chúng tôi trả lời phiếu hỗ trợ mỗi ngày.",
+      "always_open": "Truy cập 24/7",
+      "always_open_text": "Cửa hàng luôn mở cửa."
+    },
+    "video": {
+      "heading": "Trailer máy chủ"
+    },
+    "help": {
+      "heading": "Không tìm thấy câu trả lời?",
+      "text": "<p>Bạn có thể mở phiếu hỗ trợ với đội ngũ của chúng tôi.</p>",
+      "button": "Mở phiếu hỗ trợ"
+    },
+    "contact": {
+      "heading": "Liên hệ với chúng tôi",
+      "support_title": "Phiếu hỗ trợ",
+      "support_text": "Mở phiếu hỗ trợ nếu bạn có câu hỏi về đơn hàng.",
+      "help_title": "Trung tâm trợ giúp",
+      "help_text": "Giải đáp các câu hỏi thường gặp."
+    },
+    "blog": {
+      "more_posts": "Bài viết khác"
+    },
+    "order": {
+      "account_label": "Đến tài khoản của tôi"
+    },
+    "community": {
+      "goals_heading": "Mục tiêu cộng đồng",
+      "donators_heading": "Người ủng hộ hàng đầu",
+      "payments_heading": "Thanh toán gần đây"
+    },
+    "games": {
+      "hero_heading": "Máy chủ của bạn, cộng đồng của bạn",
+      "hero_subheading": "Cấp bậc, vật phẩm trang trí và rương được giao vào game ngay khi bạn thanh toán.",
+      "vote_button": "Bình chọn cho chúng tôi",
+      "servers_heading": "Máy chủ của chúng tôi",
+      "ranks_heading": "Cấp bậc",
+      "ranks_text": "Ủng hộ máy chủ và mở khóa thêm đặc quyền.",
+      "cosmetics_heading": "Trang trí",
+      "cosmetics_text": "Nổi bật với thú cưng, hiệu ứng vệt và mũ.",
+      "discord_heading": "Tham gia cộng đồng",
+      "discord_text": "<p>Sự kiện, quà tặng và hỗ trợ đều có trên Discord của chúng tôi.</p>",
+      "discord_button": "Vào Discord",
+      "faq_join_question": "Làm sao để vào máy chủ?",
+      "faq_join_answer": "<p>Sao chép địa chỉ máy chủ ở trên và thêm vào danh sách máy chủ trong game.</p>",
+      "faq_chest_question": "Rương là gì?",
+      "faq_chest_answer": "<p>Vật phẩm đã mua nằm trong rương cho đến khi bạn nhận trong game, nên không mất gì khi bạn ngoại tuyến.</p>",
+      "chest_text": "Vật phẩm bạn mua hoặc được tặng nằm ở đây cho đến khi bạn dùng trong game.",
+      "vote_text": "Bình chọn cho chúng tôi mỗi ngày trên các trang này và nhận thưởng.",
+      "punishments_text": "Lệnh cấm, cấm chat và cảnh cáo trên các máy chủ của chúng tôi.",
+      "auth_intro": "Đăng nhập bằng tài khoản game để nhận vật phẩm đã mua.",
+      "open_chest": "Mở rương của tôi",
+      "vote": "Bình chọn",
+      "punishments": "Hình phạt",
+      "chest": "Rương",
+      "server_status_heading": "Trạng thái máy chủ"
+    }
+  },
+  "formats": {
+    "date": "%d/%m/%Y"
+  },
+  "order": {
+    "complete_title": "Cảm ơn bạn đã đặt hàng",
+    "complete_text": "Chúng tôi đã nhận được thanh toán của bạn.",
+    "processing_title": "Thanh toán của bạn đang được xử lý",
+    "processing_text": "Trang này sẽ tự cập nhật khi thanh toán được xác nhận.",
+    "not_completed_title": "Đơn hàng của bạn chưa hoàn tất",
+    "not_completed_text": "Chưa có khoản nào bị trừ. Bạn có thể quay lại giỏ hàng và thử lại.",
+    "invalid_title": "Không tìm thấy đơn hàng",
+    "invalid_text": "Liên kết đơn hàng này không hợp lệ hoặc đã hết hạn.",
+    "test_mode": "Chế độ thử nghiệm",
+    "test_mode_text": "Đây là đơn hàng thử nghiệm; không có khoản thanh toán thật nào bị trừ.",
+    "number": "Mã đơn hàng",
+    "date": "Ngày",
+    "items": "Sản phẩm",
+    "total": "Tổng cộng",
+    "back_to_cart": "Quay lại giỏ hàng",
+    "delivery": {
+      "pending": "Đang giao hàng",
+      "delivered": "Đã giao",
+      "needs_review": "Việc giao hàng đang được xem xét",
+      "failed": "Giao hàng thất bại. Đội ngũ của chúng tôi đã được thông báo.",
+      "refunded": "Đã hoàn tiền"
+    }
+  },
+  "sale": {
+    "ends_in": "Kết thúc sau {{ time }}",
+    "ends_in_days": "Kết thúc sau {{ days }} ngày {{ hours }} giờ",
+    "ended": "Đợt giảm giá đã kết thúc",
+    "off": "Giảm {{ amount }}",
+    "shop_now": "Xem ưu đãi"
+  },
+  "community": {
+    "anonymous": "Ẩn danh",
+    "goal_reached": "Đã đạt mục tiêu!",
+    "goal_monthly": "Mục tiêu tháng",
+    "goal_progress": "{{ progress }} / {{ target }}",
+    "goal_percent": "Đạt {{ percent }}%",
+    "goal_ends": "Kết thúc",
+    "goals_empty": "Hiện không có mục tiêu nào đang diễn ra.",
+    "donators_empty": "Chưa có người ủng hộ hàng đầu.",
+    "payments_empty": "Chưa có thanh toán gần đây.",
+    "just_now": "vừa xong",
+    "minutes_ago": "{{ count }} phút trước",
+    "hours_ago": "{{ count }} giờ trước",
+    "days_ago": "{{ count }} ngày trước"
+  },
+  "support": {
+    "title": "Hỗ trợ",
+    "lead": "Các yêu cầu hỗ trợ của bạn tại cửa hàng này.",
+    "new": "Yêu cầu mới",
+    "login": "Đăng nhập để xem các yêu cầu hỗ trợ của bạn.",
+    "empty": "Bạn chưa mở yêu cầu hỗ trợ nào.",
+    "new_title": "Mở yêu cầu hỗ trợ",
+    "no_categories": "Cửa hàng này chưa hỗ trợ yêu cầu hỗ trợ.",
+    "subject": "Tiêu đề",
+    "category": "Danh mục",
+    "message": "Tin nhắn",
+    "attachments": "Tệp đính kèm",
+    "attachments_hint": "PNG, JPG, WEBP hoặc PDF, mỗi tệp tối đa 10 MB, tối đa 5 tệp.",
+    "create_submit": "Gửi yêu cầu",
+    "reply_title": "Trả lời",
+    "reply_submit": "Gửi trả lời",
+    "close": "Đóng yêu cầu",
+    "reopen": "Mở lại yêu cầu",
+    "closed_note": "Yêu cầu này đã đóng. Hãy mở lại nếu bạn vẫn cần trợ giúp.",
+    "system": "Trả lời tự động",
+    "you": "Bạn",
+    "not_found": "Không tìm thấy yêu cầu này.",
+    "status": {
+      "open": "Đang mở",
+      "replied": "Đã trả lời",
+      "in_progress": "Đang xử lý",
+      "closed": "Đã đóng"
+    },
+    "errors": {
+      "file_type": "Chỉ có thể đính kèm tệp PNG, JPG, WEBP và PDF.",
+      "file_size": "Mỗi tệp tối đa 10 MB.",
+      "too_many": "Bạn có thể đính kèm tối đa 5 tệp.",
+      "upload_failed": "Không tải lên được một tệp. Hãy thử lại."
+    }
+  },
+  "applications": {
+    "title": "Đơn ứng tuyển",
+    "lead": "Ứng tuyển để tham gia đội ngũ. Chọn một biểu mẫu để bắt đầu.",
+    "apply": "Ứng tuyển",
+    "empty": "Hiện chưa có đơn ứng tuyển nào đang mở.",
+    "mine": "Đơn của bạn",
+    "team_note": "Ghi chú từ đội ngũ",
+    "status": {
+      "pending": "Đang chờ",
+      "approved": "Đã duyệt",
+      "rejected": "Bị từ chối"
+    },
+    "login": "Đăng nhập để ứng tuyển",
+    "submit": "Gửi đơn",
+    "sent": "Đơn của bạn đã được gửi.",
+    "not_found": "Không tìm thấy biểu mẫu ứng tuyển này."
+  },
+  "games": {
+    "servers": {
+      "address": "Địa chỉ máy chủ",
+      "open_store": "Mở cửa hàng",
+      "players_online": "Người chơi trực tuyến: {{ online }}",
+      "servers_online": "Máy chủ trực tuyến: {{ online }}"
+    },
+    "ranks": {
+      "most_popular": "Phổ biến nhất"
+    },
+    "chest": {
+      "title": "Rương",
+      "use": "Dùng",
+      "used": "Đã dùng",
+      "received": "Đã nhận",
+      "empty": "Rương của bạn đang trống.",
+      "login": "Đăng nhập để xem rương của bạn.",
+      "use_success": "Đã gửi đến máy chủ. Vào trò chơi để nhận."
+    },
+    "vote": {
+      "title": "Bình chọn",
+      "open": "Bình chọn",
+      "claim": "Nhận thưởng",
+      "cooldown": "Thời gian chờ: {{ hours }} giờ",
+      "empty": "Chưa có trang bình chọn nào.",
+      "claimed": "Đã nhận thưởng."
+    },
+    "punishments": {
+      "title": "Hình phạt",
+      "player": "Người chơi",
+      "type": "Loại",
+      "reason": "Lý do",
+      "staff": "Quản trị viên",
+      "date": "Ngày",
+      "expires": "Kết thúc",
+      "permanent": "Vĩnh viễn",
+      "expired": "Đã hết hạn",
+      "empty": "Không có hình phạt nào.",
+      "types": {
+        "all": "Tất cả",
+        "ban": "Cấm",
+        "mute": "Cấm chat",
+        "kick": "Đuổi",
+        "warn": "Cảnh cáo"
+      }
+    },
+    "discord": {
+      "join": "Tham gia Discord của chúng tôi"
+    },
+    "account": {
+      "minecraft_title": "Tài khoản Minecraft",
+      "verified": "Đã xác minh bằng Microsoft",
+      "edition_java": "Java Edition",
+      "edition_bedrock": "Bedrock Edition",
+      "connect": "Liên kết tài khoản Microsoft",
+      "connect_hint": "Tên người dùng trên trang phải trùng với tên Minecraft của bạn.",
+      "unlink": "Hủy liên kết"
+    },
+    "server_status": {
+      "online": "Trực tuyến",
+      "offline": "Ngoại tuyến",
+      "stale": "Trạng thái đã biết gần nhất",
+      "checking": "Đang kiểm tra trạng thái…",
+      "players": "Người chơi",
+      "map": "Bản đồ",
+      "version": "Phiên bản",
+      "join": "Tham gia",
+      "copy_address": "Sao chép địa chỉ",
+      "offline_hint": "Máy chủ này hiện đang ngoại tuyến."
+    }
+  }
+}

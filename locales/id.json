@@ -1,0 +1,602 @@
+{
+  "general": {
+    "skip_to_content": "Langsung ke konten",
+    "menu": "Menu",
+    "main_menu": "Menu utama",
+    "close": "Tutup",
+    "theme_toggle": "Tema terang/gelap",
+    "view_all": "Lihat semua",
+    "read_more": "Baca selengkapnya",
+    "back_home": "Kembali ke beranda",
+    "website": "Situs web",
+    "video": "Video",
+    "social": {
+      "discord": "Discord",
+      "youtube": "YouTube"
+    },
+    "copy": "Salin",
+    "copied": "Disalin"
+  },
+  "product": {
+    "add_to_cart": "Tambah ke keranjang",
+    "added": "Ditambahkan ke keranjang",
+    "sold_out": "Habis",
+    "in_stock": "Tersedia",
+    "stock_left": "Sisa",
+    "sale": "Diskon",
+    "regular_price": "Harga normal",
+    "description": "Deskripsi",
+    "empty": "Belum ada produk di sini.",
+    "not_found": "Produk tidak ditemukan",
+    "delivery_servers": "Dikirim ke",
+    "purchase_limit": {
+      "lifetime": "Batas: {{ max }} per pelanggan",
+      "day": "Batas: {{ max }} per pelanggan per hari",
+      "week": "Batas: {{ max }} per pelanggan per minggu",
+      "month": "Batas: {{ max }} per pelanggan per bulan"
+    },
+    "limit_reached": "Kamu telah mencapai batas pembelian produk ini.",
+    "requires_products": "Memerlukan: {{ products }}",
+    "requires_any_product": "Memerlukan salah satu dari: {{ products }}",
+    "add_error": "Produk ini tidak dapat ditambahkan ke keranjang.",
+    "variables": {
+      "heading": "Opsi produk",
+      "required": "wajib",
+      "choose": "Pilih opsi",
+      "choose_options": "Pilih opsi produk",
+      "price_up": "+{{ amount }}",
+      "price_down": "−{{ amount }}",
+      "price_options": "{{ amount }} untuk opsi yang dipilih",
+      "price_now": "Harga dengan opsi yang dipilih: {{ amount }}",
+      "yes": "Ya",
+      "invalid": "Periksa kolom yang ditandai.",
+      "errors": {
+        "required": "Kolom ini wajib diisi.",
+        "unknown": "Opsi ini tidak tersedia untuk produk ini.",
+        "type": "Format nilai salah.",
+        "pattern": "Nilai tidak sesuai dengan format yang diwajibkan.",
+        "unsafe": "Gunakan satu kata: hanya huruf, angka, _ . - dan tanpa spasi.",
+        "too_short": "Nilai terlalu pendek.",
+        "too_long": "Nilai terlalu panjang.",
+        "too_small": "Nilai terlalu kecil.",
+        "too_large": "Nilai terlalu besar.",
+        "option": "Pilih salah satu opsi yang tersedia."
+      }
+    },
+    "tier": {
+      "upgrade_for": "Upgrade seharga",
+      "upgrade": "Upgrade",
+      "higher_owned": "Tingkat lebih tinggi dimiliki",
+      "higher_owned_note": "Kamu sudah memiliki tingkat yang lebih tinggi di grup ini.",
+      "owned": "dimiliki",
+      "ladder_label": "Tingkat {{ group }}",
+      "credit_note": "{{ tier }} milikmu diperhitungkan: potongan {{ amount }}."
+    },
+    "gallery_show": "Tampilkan gambar {{ number }}",
+    "facts": {
+      "billing": "Penagihan",
+      "billed_month": "Setiap bulan",
+      "billed_year": "Setiap tahun",
+      "billed_months": "Setiap {{ count }} bulan",
+      "billed_years": "Setiap {{ count }} tahun",
+      "short_month": "/ bulan",
+      "short_year": "/ tahun",
+      "short_months": "setiap {{ count }} bulan",
+      "short_years": "setiap {{ count }} tahun",
+      "duration": "Durasi (hari)",
+      "gift_card": "Kartu hadiah",
+      "gift_card_custom": "Pilih nominal bebas dari {{ min }} sampai {{ max }} saat checkout",
+      "gift_card_fixed": "Gunakan kode saat checkout",
+      "gift": "Hadiah",
+      "giftable": "Kamu bisa mengirim ini ke pemain lain saat checkout",
+      "requirement": "Persyaratan",
+      "verified_minecraft": "Akun Minecraft terverifikasi diperlukan",
+      "download": "Unduhan",
+      "license": "Lisensi",
+      "license_key": "Kunci dikirim setelah pembelian",
+      "activations": "{{ count }} aktivasi",
+      "downloads": "Unduhan",
+      "download_limit": "Hingga {{ count }} unduhan"
+    }
+  },
+  "cart": {
+    "title": "Keranjang",
+    "empty": "Keranjang Anda kosong.",
+    "continue": "Lanjut belanja",
+    "summary": "Ringkasan pesanan",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Hapus",
+    "increase": "Tambah jumlah",
+    "decrease": "Kurangi jumlah",
+    "estimated": "Jumlah perkiraan; jumlah akhir ditentukan saat pembayaran.",
+    "coupon": {
+      "label": "Kode kupon",
+      "apply": "Terapkan",
+      "applied": "Kupon yang diterapkan",
+      "remove": "Hapus kupon {{ code }}",
+      "discount": "Diskon ({{ code }})",
+      "free_product": "Produk hadiah ditambahkan ke pesanan Anda.",
+      "removed": "Kupon {{ code }} sudah tidak berlaku sehingga dihapus.",
+      "error": "Kupon tidak dapat diterapkan. Coba lagi.",
+      "remove_error": "Kupon tidak dapat dihapus. Coba lagi.",
+      "errors": {
+        "not_found": "Kode kupon ini tidak ada.",
+        "inactive": "Kupon ini sedang tidak aktif.",
+        "usage_limit_reached": "Kupon ini sudah mencapai batas penggunaan.",
+        "already_used_by_user": "Anda sudah pernah menggunakan kupon ini.",
+        "not_assigned_to_user": "Kupon ini tidak tersedia untuk akun Anda.",
+        "cart_total_below_minimum": "Kupon ini memerlukan total keranjang minimal {{ amount }}.",
+        "invalid_for_product": "Kupon ini tidak berlaku untuk produk di keranjang Anda.",
+        "invalid_type": "Kupon ini tidak dapat digunakan untuk pesanan ini."
+      }
+    },
+    "variable_issue_hint": "Hapus item ini lalu tambahkan lagi dengan opsi yang valid.",
+    "upgrade": {
+      "from": "Upgrade dari {{ tier }}",
+      "generic": "Harga upgrade",
+      "credit": "Kredit tingkat: −{{ amount }}"
+    }
+  },
+  "store": {
+    "title": "Toko",
+    "no_servers": "Belum ada server yang ditambahkan.",
+    "no_categories": "Server ini belum memiliki kategori.",
+    "players_online": "Online",
+    "filter": "Filter produk",
+    "sort": "Urutkan",
+    "sort_default": "Rekomendasi",
+    "sort_price_asc": "Harga: terendah ke tertinggi",
+    "sort_price_desc": "Harga: tertinggi ke terendah",
+    "sort_name": "Nama",
+    "price_min": "Harga min.",
+    "price_max": "Harga maks.",
+    "apply": "Terapkan",
+    "reset": "Hapus",
+    "product_count": "Produk",
+    "servers": "Server",
+    "categories": "Kategori",
+    "all_products": "Semua produk",
+    "sort_newest": "Terbaru",
+    "pagination": "Halaman",
+    "previous_page": "Sebelumnya",
+    "next_page": "Berikutnya"
+  },
+  "auth": {
+    "login_title": "Masuk",
+    "register_title": "Daftar",
+    "username": "Nama pengguna",
+    "email": "Email",
+    "password": "Kata sandi",
+    "confirm_password": "Konfirmasi kata sandi",
+    "new_password": "Kata sandi baru",
+    "submit_login": "Masuk",
+    "submit_register": "Buat akun",
+    "no_account": "Belum punya akun?",
+    "have_account": "Sudah punya akun?",
+    "forgot": "Lupa kata sandi",
+    "forgot_title": "Atur ulang kata sandi",
+    "forgot_text": "Masukkan email akun Anda, lalu kami akan mengirimkan tautan untuk mengatur ulang kata sandi.",
+    "send_link": "Kirim tautan",
+    "reset_title": "Buat kata sandi baru",
+    "reset_submit": "Simpan kata sandi",
+    "back_to_login": "Kembali ke halaman masuk",
+    "or": "atau",
+    "continue_with": "Lanjutkan dengan",
+    "success_forgot": "Jika email tersebut terdaftar, tautan atur ulang telah dikirim.",
+    "success_reset": "Kata sandi Anda telah diperbarui. Mengalihkan ke halaman masuk.",
+    "error_generic": "Terjadi kesalahan. Periksa data Anda, lalu coba lagi.",
+    "logout": "Keluar",
+    "microsoft": "Masuk dengan Microsoft",
+    "microsoft_hint": "Gunakan akun Minecraft: Java Edition. Pembelian dikirim ke akunmu yang terverifikasi.",
+    "microsoft_bedrock_hint": "Pemain Bedrock dapat masuk dengan akun Xbox.",
+    "connected": "Terhubung: {{ username }}"
+  },
+  "account": {
+    "title": "Akun saya",
+    "guest": "Masuk untuk melihat profil",
+    "member_since": "Anggota sejak",
+    "balance": "Saldo",
+    "top_up": "Isi saldo",
+    "wall": "Dinding profil",
+    "no_wall": "Belum ada pesan.",
+    "data_export": "Unduh data Anda",
+    "orders": "Pesanan",
+    "orders_lead": "Pembelian Anda di toko ini.",
+    "orders_empty": "Anda belum membuat pesanan.",
+    "orders_load_failed": "Pesanan Anda tidak dapat dimuat. Muat ulang halaman.",
+    "order_not_found": "Pesanan ini tidak ditemukan.",
+    "order_number": "Pesanan {{ number }}",
+    "older_orders": "Tampilkan pesanan lama",
+    "back_to_account": "Kembali ke akun saya",
+    "back_to_orders": "Semua pesanan",
+    "order_items": "Item",
+    "order_subtotal": "Subtotal",
+    "order_discount": "Diskon",
+    "order_tax": "Pajak",
+    "order_total": "Total",
+    "order_refunded": "Dikembalikan",
+    "order_receipt": "Tanda terima",
+    "order_invoice": "Faktur",
+    "community_privacy": "Privasi komunitas",
+    "subscriptions": "Langganan",
+    "redeem": {
+      "title": "Tukarkan kode",
+      "help": "Punya kode? Masukkan untuk mendapatkan hadiahmu.",
+      "label": "Kode",
+      "submit": "Tukarkan",
+      "success": "Kode berhasil ditukarkan. Akunmu sudah diperbarui."
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "empty": "Belum ada postingan.",
+    "not_found": "Postingan tidak ditemukan.",
+    "by": "Oleh",
+    "back": "Semua postingan"
+  },
+  "forum": {
+    "title": "Forum",
+    "topics": "Topik",
+    "replies": "Balasan",
+    "views": "Dilihat",
+    "empty": "Belum ada kategori forum.",
+    "no_topics": "Belum ada topik di kategori ini.",
+    "not_found": "Topik tidak ditemukan.",
+    "pinned": "Disematkan",
+    "locked": "Dikunci",
+    "login_to_reply": "Masuk untuk membalas",
+    "new_topic": "Topik baru",
+    "new_title": "Mulai topik",
+    "category": "Kategori",
+    "topic_title": "Judul",
+    "message": "Pesan",
+    "post_topic": "Kirim topik",
+    "reply": "Balas",
+    "send_reply": "Kirim balasan",
+    "pending_notice": "Topikmu terkirim dan menunggu persetujuan.",
+    "locked_notice": "Topik ini dikunci.",
+    "login_to_post": "Masuk untuk memulai topik"
+  },
+  "help": {
+    "title": "Bantuan",
+    "empty": "Pusat bantuan masih kosong.",
+    "faq": "Pertanyaan umum",
+    "no_articles": "Belum ada artikel di kategori ini."
+  },
+  "search": {
+    "title": "Pencarian",
+    "placeholder": "Cari produk",
+    "submit": "Cari",
+    "hint": "Ketik nama produk yang Anda cari.",
+    "empty": "Tidak ada produk yang cocok dengan pencarian Anda."
+  },
+  "stats": {
+    "online": "Pemain online",
+    "members": "Anggota",
+    "sales": "Penjualan",
+    "servers": "Server"
+  },
+  "page": {
+    "empty": "Konten halaman tidak ditemukan."
+  },
+  "legal": {
+    "rules": "Aturan",
+    "privacy_policy": "Kebijakan privasi",
+    "terms_of_service": "Ketentuan layanan",
+    "empty": "Halaman ini belum dibuat.",
+    "index_title": "Kebijakan",
+    "platform_heading": "Dokumen Crafter",
+    "version": "Versi {{ version }}",
+    "back_to_index": "Semua kebijakan"
+  },
+  "errors": {
+    "not_found_title": "Halaman tidak ditemukan",
+    "not_found_text": "Halaman yang Anda cari mungkin telah dipindahkan atau dihapus.",
+    "server_title": "Terjadi kesalahan",
+    "server_text": "Halaman ini tidak dapat ditampilkan sekarang. Coba lagi sebentar lagi.",
+    "maintenance_title": "Sedang dalam pemeliharaan",
+    "maintenance_text": "Toko sedang dalam pemeliharaan singkat. Silakan coba lagi nanti."
+  },
+  "cookie": {
+    "label": "Pemberitahuan cookie",
+    "text": "Kami menggunakan cookie yang diperlukan agar situs dapat berfungsi.",
+    "policy": "Detail",
+    "accept": "OK"
+  },
+  "localization": {
+    "language": "Bahasa",
+    "currency": "Mata uang",
+    "search_currency": "Cari mata uang",
+    "no_results": "Mata uang tidak ditemukan"
+  },
+  "content": {
+    "announcement": "Diskon 20% untuk semua rank akhir pekan ini",
+    "custom_html": "<p>Konten kustom</p>",
+    "faq": {
+      "heading": "Pertanyaan umum",
+      "delivery_question": "Berapa lama pengirimannya?",
+      "delivery_answer": "<p>Item dikirim ke dalam game segera setelah pembayaranmu dikonfirmasi.</p>",
+      "refund_question": "Apakah saya bisa mendapatkan pengembalian dana?",
+      "refund_answer": "<p>Item yang belum digunakan dapat dikembalikan dananya dalam 14 hari.</p>",
+      "payment_question": "Metode pembayaran apa saja yang tersedia?",
+      "payment_answer": "<p>Kamu bisa membayar dengan kartu atau saldo.</p>",
+      "when_delivered_question": "Kapan item dikirim?"
+    },
+    "featured_products": "Produk unggulan",
+    "common": {
+      "store": "Toko",
+      "all_products": "Semua produk",
+      "cart": "Keranjang",
+      "search": "Cari",
+      "blog": "Blog",
+      "forum": "Forum",
+      "help": "Bantuan",
+      "contact": "Kontak",
+      "applications": "Lamaran"
+    },
+    "footer": {
+      "text": "<p>Toko yang cepat dan aman untuk para pemain.</p>",
+      "community": "Komunitas",
+      "follow_us": "Ikuti kami"
+    },
+    "about": {
+      "heading": "Tentang kami",
+      "text": "<p>Kami menghadirkan pengalaman bermain yang adil, cepat, dan aman bagi komunitas kami.</p>"
+    },
+    "hero": {
+      "heading": "Selamat datang di server kami",
+      "subheading": "Rank, peti, dan lainnya, dikirim <strong>seketika</strong>.",
+      "shop_button": "Ke toko",
+      "join_server": "Gabung ke server",
+      "how_to_join": "Bagaimana cara bergabung?"
+    },
+    "events": {
+      "heading": "Acara baru setiap hari",
+      "text": "<p>Turnamen, hadiah musiman, dan acara komunitas membuat server selalu ramai.</p>",
+      "button": "Acara"
+    },
+    "announcements": "Pengumuman",
+    "cart_note": "<p>Pembayaran diproses dengan aman oleh CrafterPayments.</p>",
+    "product": {
+      "delivery_text": "<p>Setelah pembayaran, item dikirim ke dalam game secara otomatis.</p>",
+      "before_you_buy": "Sebelum membeli"
+    },
+    "features": {
+      "heading": "Mengapa kami?",
+      "instant_delivery": "Pengiriman instan",
+      "instant_delivery_text": "Item dikirim ke dalam game secara otomatis setelah pembayaran.",
+      "secure_payments": "Pembayaran aman",
+      "secure_payments_text": "Pembayaran dilindungi oleh CrafterPayments.",
+      "live_support": "Dukungan langsung",
+      "live_support_text": "Tim kami menjawab tiket dukungan setiap hari.",
+      "always_open": "Akses 24/7",
+      "always_open_text": "Toko selalu buka."
+    },
+    "video": {
+      "heading": "Trailer server"
+    },
+    "help": {
+      "heading": "Tidak menemukan jawaban?",
+      "text": "<p>Kamu bisa membuka tiket ke tim dukungan kami.</p>",
+      "button": "Buka tiket dukungan"
+    },
+    "contact": {
+      "heading": "Hubungi kami",
+      "support_title": "Tiket dukungan",
+      "support_text": "Buka tiket dukungan untuk pertanyaan tentang pesananmu.",
+      "help_title": "Pusat bantuan",
+      "help_text": "Jawaban atas pertanyaan umum."
+    },
+    "blog": {
+      "more_posts": "Postingan lainnya"
+    },
+    "order": {
+      "account_label": "Ke akun saya"
+    },
+    "community": {
+      "goals_heading": "Target komunitas",
+      "donators_heading": "Donatur teratas",
+      "payments_heading": "Pembayaran terbaru"
+    },
+    "games": {
+      "hero_heading": "Servermu, komunitasmu",
+      "hero_subheading": "Rank, kosmetik, dan peti dikirim ke dalam game begitu kamu membayar.",
+      "vote_button": "Vote untuk kami",
+      "servers_heading": "Server kami",
+      "ranks_heading": "Rank",
+      "ranks_text": "Dukung server dan buka keuntungan tambahan.",
+      "cosmetics_heading": "Kosmetik",
+      "cosmetics_text": "Tampil beda dengan peliharaan, jejak, dan topi.",
+      "discord_heading": "Gabung ke komunitas",
+      "discord_text": "<p>Acara, giveaway, dan dukungan ada di Discord kami.</p>",
+      "discord_button": "Gabung Discord",
+      "faq_join_question": "Bagaimana cara masuk ke server?",
+      "faq_join_answer": "<p>Salin alamat server di atas dan tambahkan ke daftar server di game-mu.</p>",
+      "faq_chest_question": "Apa itu peti?",
+      "faq_chest_answer": "<p>Item yang kamu beli menunggu di peti sampai kamu mengambilnya di game, jadi tidak ada yang hilang saat kamu offline.</p>",
+      "chest_text": "Item yang kamu beli atau terima menunggu di sini sampai kamu menggunakannya di game.",
+      "vote_text": "Vote untuk kami setiap hari di situs-situs ini dan klaim hadiahmu.",
+      "punishments_text": "Ban, mute, dan peringatan yang diberikan di server kami.",
+      "auth_intro": "Masuk dengan akun game-mu agar pembelianmu terkirim.",
+      "open_chest": "Buka petiku",
+      "vote": "Vote",
+      "punishments": "Hukuman",
+      "chest": "Peti",
+      "server_status_heading": "Status server"
+    }
+  },
+  "formats": {
+    "date": "%d/%m/%Y"
+  },
+  "order": {
+    "complete_title": "Terima kasih atas pesananmu",
+    "complete_text": "Pembayaranmu sudah diterima.",
+    "processing_title": "Pembayaranmu sedang diproses",
+    "processing_text": "Halaman ini akan diperbarui otomatis saat pembayaran dikonfirmasi.",
+    "not_completed_title": "Pesananmu belum selesai",
+    "not_completed_text": "Tidak ada pembayaran yang ditarik. Kamu bisa kembali ke keranjang dan mencoba lagi.",
+    "invalid_title": "Pesanan tidak ditemukan",
+    "invalid_text": "Tautan pesanan ini tidak valid atau sudah kedaluwarsa.",
+    "test_mode": "Mode uji",
+    "test_mode_text": "Ini pesanan uji; tidak ada pembayaran sungguhan.",
+    "number": "Nomor pesanan",
+    "date": "Tanggal",
+    "items": "Item",
+    "total": "Total",
+    "back_to_cart": "Kembali ke keranjang",
+    "delivery": {
+      "pending": "Pengiriman sedang berlangsung",
+      "delivered": "Terkirim",
+      "needs_review": "Pengiriman sedang ditinjau",
+      "failed": "Pengiriman gagal. Tim kami sudah diberi tahu.",
+      "refunded": "Dikembalikan"
+    }
+  },
+  "sale": {
+    "ends_in": "Berakhir dalam {{ time }}",
+    "ends_in_days": "Berakhir dalam {{ days }} h {{ hours }} j",
+    "ended": "Promo berakhir",
+    "off": "Diskon {{ amount }}",
+    "shop_now": "Lihat promo"
+  },
+  "community": {
+    "anonymous": "Anonim",
+    "goal_reached": "Target tercapai!",
+    "goal_monthly": "Target bulanan",
+    "goal_progress": "{{ progress }} dari {{ target }}",
+    "goal_percent": "{{ percent }}% tercapai",
+    "goal_ends": "Berakhir",
+    "goals_empty": "Saat ini tidak ada target aktif.",
+    "donators_empty": "Belum ada donatur teratas.",
+    "payments_empty": "Belum ada pembayaran terbaru.",
+    "just_now": "baru saja",
+    "minutes_ago": "{{ count }} mnt lalu",
+    "hours_ago": "{{ count }} jam lalu",
+    "days_ago": "{{ count }} hr lalu"
+  },
+  "support": {
+    "title": "Dukungan",
+    "lead": "Tiket dukunganmu di toko ini.",
+    "new": "Tiket baru",
+    "login": "Masuk untuk melihat tiket dukunganmu.",
+    "empty": "Kamu belum membuka tiket dukungan.",
+    "new_title": "Buka tiket dukungan",
+    "no_categories": "Tiket dukungan belum tersedia di toko ini.",
+    "subject": "Subjek",
+    "category": "Kategori",
+    "message": "Pesan",
+    "attachments": "Lampiran",
+    "attachments_hint": "PNG, JPG, WEBP, atau PDF, maksimal 10 MB per file, paling banyak 5 file.",
+    "create_submit": "Kirim tiket",
+    "reply_title": "Balas",
+    "reply_submit": "Kirim balasan",
+    "close": "Tutup tiket",
+    "reopen": "Buka kembali tiket",
+    "closed_note": "Tiket ini sudah ditutup. Buka kembali jika kamu masih butuh bantuan.",
+    "system": "Balasan otomatis",
+    "you": "Kamu",
+    "not_found": "Tiket ini tidak ditemukan.",
+    "status": {
+      "open": "Terbuka",
+      "replied": "Dibalas",
+      "in_progress": "Diproses",
+      "closed": "Ditutup"
+    },
+    "errors": {
+      "file_type": "Hanya file PNG, JPG, WEBP, dan PDF yang dapat dilampirkan.",
+      "file_size": "Setiap file maksimal 10 MB.",
+      "too_many": "Kamu bisa melampirkan paling banyak 5 file.",
+      "upload_failed": "Sebuah file gagal diunggah. Coba lagi."
+    }
+  },
+  "applications": {
+    "title": "Lamaran",
+    "lead": "Lamar untuk bergabung dengan tim. Pilih formulir untuk memulai.",
+    "apply": "Lamar",
+    "empty": "Saat ini tidak ada lamaran yang dibuka.",
+    "mine": "Lamaranmu",
+    "team_note": "Catatan tim",
+    "status": {
+      "pending": "Menunggu",
+      "approved": "Disetujui",
+      "rejected": "Ditolak"
+    },
+    "login": "Masuk untuk melamar",
+    "submit": "Kirim lamaran",
+    "sent": "Lamaranmu terkirim.",
+    "not_found": "Formulir lamaran ini tidak ditemukan."
+  },
+  "games": {
+    "servers": {
+      "address": "Alamat server",
+      "open_store": "Buka toko",
+      "players_online": "Pemain online: {{ online }}",
+      "servers_online": "Server online: {{ online }}"
+    },
+    "ranks": {
+      "most_popular": "Terpopuler"
+    },
+    "chest": {
+      "title": "Peti",
+      "use": "Gunakan",
+      "used": "Terpakai",
+      "received": "Diterima",
+      "empty": "Petimu kosong.",
+      "login": "Masuk untuk melihat petimu.",
+      "use_success": "Terkirim ke server. Masuk ke game untuk menerimanya."
+    },
+    "vote": {
+      "title": "Vote",
+      "open": "Vote",
+      "claim": "Klaim hadiah",
+      "cooldown": "Jeda: {{ hours }} jam",
+      "empty": "Belum ada situs vote.",
+      "claimed": "Hadiah diklaim."
+    },
+    "punishments": {
+      "title": "Hukuman",
+      "player": "Pemain",
+      "type": "Jenis",
+      "reason": "Alasan",
+      "staff": "Staf",
+      "date": "Tanggal",
+      "expires": "Berakhir",
+      "permanent": "Permanen",
+      "expired": "Kedaluwarsa",
+      "empty": "Tidak ada hukuman untuk ditampilkan.",
+      "types": {
+        "all": "Semua",
+        "ban": "Ban",
+        "mute": "Bisu",
+        "kick": "Kick",
+        "warn": "Peringatan"
+      }
+    },
+    "discord": {
+      "join": "Gabung ke Discord kami"
+    },
+    "account": {
+      "minecraft_title": "Akun Minecraft",
+      "verified": "Terverifikasi dengan Microsoft",
+      "edition_java": "Java Edition",
+      "edition_bedrock": "Bedrock Edition",
+      "connect": "Hubungkan akun Microsoft",
+      "connect_hint": "Nama pengguna di situs harus sama dengan nama Minecraft-mu.",
+      "unlink": "Putuskan"
+    },
+    "server_status": {
+      "online": "Online",
+      "offline": "Offline",
+      "stale": "Status terakhir yang diketahui",
+      "checking": "Memeriksa status…",
+      "players": "Pemain",
+      "map": "Peta",
+      "version": "Versi",
+      "join": "Gabung",
+      "copy_address": "Salin alamat",
+      "offline_hint": "Server ini sedang offline."
+    }
+  }
+}
